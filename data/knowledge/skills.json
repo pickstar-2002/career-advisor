@@ -1,0 +1,162 @@
+[
+  {
+    "id": "skill_001",
+    "name": "编程能力",
+    "description": "能够使用编程语言实现算法和解决问题，是技术开发岗位的核心技能。",
+    "importance": "核心技能 - 技术岗位必备",
+    "assessment_criteria": ["能够熟练使用至少一门编程语言", "理解数据结构和算法", "能够解决实际问题", "代码规范、可维护"],
+    "learning_resources": {
+      "online_courses": ["Coursera: Programming Fundamentals", "LeetCode算法练习", "极客时间: 数据结构与算法", "B站: 尚硅谷/黑马程序员"],
+      "books": ["《算法导论》", "《代码整洁之道》", "《编程珠玑》", "《深入理解计算机系统》"],
+      "practice": ["LeetCode", "牛客网", "Codeforces", "GitHub开源项目"]
+    },
+    "learning_path": "选择一门语言（Python/Java/JS）→ 学习基础语法 → 数据结构与算法 → 刷题实践 → 项目实战 → 持续精进",
+    "time_estimate": "入门: 3-6个月 | 熟练: 1-2年 | 精通: 3-5年",
+    "career_applications": ["前端开发", "后端开发", "全栈开发", "移动开发", "AI/ML工程师", "数据工程师"],
+    "certifications": ["无强制认证，但可考取：Oracle Java认证、AWS开发者认证"]
+  },
+  {
+    "id": "skill_002",
+    "name": "数据分析",
+    "description": "能够收集、清洗、分析和可视化数据，从数据中发现规律和洞察，支持业务决策。",
+    "importance": "高需求技能 - 各行各业都需要",
+    "assessment_criteria": ["熟练使用SQL提取数据", "使用Python/R进行数据分析", "数据可视化能力", "统计学基础", "业务分析能力"],
+    "learning_resources": {
+      "online_courses": ["Coursera: Data Science Specialization", "Udacity: Data Analyst Nanodegree", "网易云课堂: 数据分析课程", "Kaggle Learn"],
+      "books": ["《Python数据分析》", "《SQL必知必会》", "《深入浅出数据分析》", "《精益数据分析》"],
+      "practice": ["Kaggle竞赛", "天池竞赛", "个人数据分析项目", "公开数据集练习"]
+    },
+    "learning_path": "Excel基础 → SQL → Python/R → 统计学 → 数据可视化 → 机器学习基础 → 业务分析",
+    "time_estimate": "入门: 2-4个月 | 熟练: 6-12个月 | 精通: 2-3年",
+    "career_applications": ["数据分析师", "商业分析师", "产品经理", "运营", "数据科学家"],
+    "certifications": ["Google Data Analytics Certificate", "Tableau Desktop Specialist", "CDMP数据管理认证"]
+  },
+  {
+    "id": "skill_003",
+    "name": "沟通能力",
+    "description": "能够清晰表达想法，有效倾听，与他人协作达成共识。软技能中最重要的一项。",
+    "importance": "通用技能 - 所有岗位必备",
+    "assessment_criteria": ["能够清晰表达复杂概念", "积极倾听并理解他人", "有效协调和谈判", "书面和口头沟通", "跨部门协作"],
+    "learning_resources": {
+      "online_courses": ["Toastmasters International演讲俱乐部", "得到: 沟通技巧课程", "TED演讲学习", "Coursera: Communication Skills"],
+      "books": ["《非暴力沟通》", "《关键对话》", "《演讲的力量》", "《金字塔原理》"],
+      "practice": ["参加演讲俱乐部", "主动分享会发言", "写技术博客", "跨部门项目协作"]
+    },
+    "learning_path": "学习沟通理论 → 刻意练习（演讲/写作）→ 获取反馈 → 持续改进 → 形成个人风格",
+    "time_estimate": "持续改进，终身学习",
+    "career_applications": ["所有职业，尤其是：产品经理", "项目经理", "销售", "咨询", "管理岗"],
+    "certifications": ["Toastmasters: Competent Communicator", "PMP(含沟通模块)"]
+  },
+  {
+    "id": "skill_004",
+    "name": "项目管理",
+    "description": "能够规划、执行、监控和收尾项目，确保项目按时、按质、按预算完成。",
+    "importance": "管理技能 - 晋升管理岗必备",
+    "assessment_criteria": ["项目规划能力", "进度和风险管理", "资源协调", " stakeholder管理", "敏捷开发实践"],
+    "learning_resources": {
+      "online_courses": ["PMI: PMP认证培训", "Scrum Alliance: 敏捷认证", "中国大学MOOC: 项目管理", "极客时间: 项目管理实战"],
+      "books": ["《项目管理知识体系指南(PMBOK)》", "《敏捷项目管理》", "《人月神话》", "《Scrum敏捷项目管理》"],
+      "practice": ["担任项目Leader", "使用Jira/Trello管理项目", "参与敏捷开发", "复盘总结经验"]
+    },
+    "learning_path": "学习项目管理基础 → 参与项目实践 → 担任小项目负责人 → 学习敏捷/Scrum → 考取PMP认证 → 实践高级项目管理",
+    "time_estimate": "入门: 6-12个月 | 熟练: 2-3年 | 精通: 5年以上",
+    "career_applications": ["项目经理", "产品经理", "技术负责", "团队Leader", "咨询顾问"],
+    "certifications": ["PMP(项目管理专业人士)", "ACP(敏捷管理专业人士)", "CSM(认证Scrum主管)", "Prince2"]
+  },
+  {
+    "id": "skill_005",
+    "name": "英语能力",
+    "description": "能够阅读英文技术文档，参与国际交流，获取前沿信息。是技术进阶的加速器。",
+    "importance": "加分技能 - 职业发展加速器",
+    "assessment_criteria": ["能够阅读英文技术文档", "能够用英文进行基本沟通", "能够听懂英文技术视频", "能够用英文写邮件"],
+    "learning_resources": {
+      "online_courses": ["Duolingo", "流利说", "Coursera英文课程", "BBC Learning English"],
+      "practice": ["阅读英文技术博客(Medium/Dev.to)", "看英文技术会议视频", "用英文写技术文档", "参与英文技术社区(StackOverflow/GitHub)"],
+      "daily_habit": "每天30分钟阅读/听力练习，持续6个月可见明显效果"
+    },
+    "learning_path": "词汇积累（技术词汇优先）→ 阅读英文文档 → 听英文教程 → 尝试英文写作 → 参与英文讨论 → 持续使用",
+    "time_estimate": "日常使用: 6-12个月 | 熟练: 1-2年 | 精通: 3-5年（沉浸式环境）",
+    "career_applications": ["所有技术岗位，尤其是：外企工作", "国际项目", "技术研究", "开源贡献"],
+    "certifications": ["托福TOEFL", "雅思IELTS", "托业TOEIC"]
+  },
+  {
+    "id": "skill_006",
+    "name": "系统设计",
+    "description": "能够设计可扩展、可维护、高可用的软件系统架构，是高级工程师的核心能力。",
+    "importance": "高级技能 - 晋升高级/架构师必备",
+    "assessment_criteria": ["能够设计API接口", "理解数据库设计和优化", "了解分布式系统", "能够做容量规划", "考虑可扩展性和可靠性"],
+    "learning_resources": {
+      "online_courses": ["系统设计面试(SYSTEM DESIGN)", "Grokking System Design Interview", "MIT: Distributed Systems", "伯克利CS162"],
+      "books": ["《数据密集型应用系统设计》", "《系统设计面试》", "《大型网站技术架构》", "《深入理解计算机系统》"],
+      "practice": ["阅读大厂技术博客", "设计开源项目架构", "参与系统重构", "Code Review学习"]
+    },
+    "learning_path": "学习基础组件(DB/Cache/Queue)→ 学习常见架构模式 → 阅读优秀系统设计案例 → 实际项目设计 → 复盘优化",
+    "time_estimate": "入门: 1-2年 | 熟练: 3-5年 | 精通: 5-10年",
+    "career_applications": ["后端开发", "全栈开发", "架构师", "技术专家"],
+    "certifications": ["AWS Solutions Architect", "阿里云ACP/ACE认证"]
+  },
+  {
+    "id": "skill_007",
+    "name": "前端开发",
+    "description": "能够开发用户界面，实现良好的用户体验和交互效果。",
+    "importance": "专业技能 - 前端岗位必备",
+    "assessment_criteria": ["熟练HTML/CSS/JavaScript", "掌握至少一个框架(React/Vue)", "理解响应式设计", "性能优化能力", "工程化工具使用"],
+    "learning_resources": {
+      "online_courses": ["freeCodeCamp", "MDN Web Docs", "极客时间: 前端课程", "掘金前端专栏"],
+      "books": ["《JavaScript高级程序设计》", "《CSS揭秘》", "《React设计模式》", "《Vue.js设计与实现》"],
+      "practice": ["仿写知名网站", "参与开源项目", "个人作品集", "CodePen每日练习"]
+    },
+    "learning_path": "HTML/CSS → JavaScript → 框架(React/Vue) → 工程化 → 性能优化 → 架构设计",
+    "time_estimate": "入门: 3-6个月 | 熟练: 1-2年 | 精通: 3-5年",
+    "career_applications": ["前端开发", "全栈开发", "移动端开发"],
+    "certifications": ["无强制认证，作品集是关键"]
+  },
+  {
+    "id": "skill_008",
+    "name": "产品思维",
+    "description": "能够从用户角度思考问题，理解用户需求，设计符合用户期望的产品。",
+    "importance": "软技能 - 产品/技术通用",
+    "assessment_criteria": ["用户洞察能力", "需求分析能力", "优先级判断", "数据驱动决策", "商业敏感度"],
+    "learning_resources": {
+      "online_courses": ["Coursera: Digital Product Management", "得到: 产品思维课程", "人人都是产品经理", "混沌大学"],
+      "books": ["《启示录》", "《精益创业》", "《设计心理学》", "《用户体验要素》"],
+      "practice": ["分析成功/失败产品", "做用户访谈", "写PRD", "A/B测试实践"]
+    },
+    "learning_path": "学习用户研究 → 理解产品生命周期 → 学习数据分析 → 实践产品设计 → 复盘迭代",
+    "time_estimate": "入门: 6-12个月 | 熟练: 2-3年 | 精通: 5年以上",
+    "career_applications": ["产品经理", "设计师", "工程师", "创业者"],
+    "certifications": ["NPDP产品经理认证", "Google UX Design Certificate"]
+  },
+  {
+    "id": "skill_009",
+    "name": "学习能力",
+    "description": "快速学习新知识、新技能的能力，在快速变化的技术环境中尤为重要。",
+    "importance": "核心软技能 - 终身学习必备",
+    "assessment_criteria": ["能够快速掌握新概念", "善于总结和归纳", "有系统学习方法", "能够举一反三", "持续学习习惯"],
+    "learning_resources": {
+      "online_courses": ["Coursera: Learning How to Learn", "得到: 怎样成为高效学习者", "Udemy: 快速学习技巧"],
+      "books": ["《如何阅读一本书》", "《刻意练习》", "《学习之道》", "《认知天性》"],
+      "practice": ["费曼学习法", "思维导图", "番茄工作法", "间隔重复"]
+    },
+    "learning_path": "了解学习方法 → 建立学习系统 → 刻意练习 → 持续反馈 → 形成习惯",
+    "time_estimate": "持续改进，终身学习",
+    "career_applications": ["所有职业，是适应变化的核心能力"],
+    "certifications": ["无认证，实践和成果是证明"]
+  },
+  {
+    "id": "skill_010",
+    "name": "解决问题能力",
+    "description": "面对复杂问题时，能够分析根因、提出方案并有效解决问题的能力。",
+    "importance": "通用核心技能 - 所有岗位必备",
+    "assessment_criteria": ["问题定义能力", "根因分析能力", "创造性思维", "执行力", "结果评估"],
+    "learning_resources": {
+      "online_courses": ["Coursera: Creative Problem Solving", "Udemy: Critical Thinking", "得到: 问题解决方法论"],
+      "books": ["《麦肯锡方法》", "《金字塔原理》", "《问题解决力》", "《批判性思维》"],
+      "practice": ["5Why分析法", "思维导图", "SWOT分析", "案例研究"]
+    },
+    "learning_path": "学习问题分析框架 → 练习结构化思维 → 应用到实际问题 → 复盘总结 → 形成自己的方法",
+    "time_estimate": "持续改进，终身学习",
+    "career_applications": ["所有职业，尤其是：咨询", "产品经理", "工程师", "管理岗"],
+    "certifications": ["无认证，实际解决问题能力是证明"]
+  }
+]
